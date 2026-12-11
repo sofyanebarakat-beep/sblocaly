@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111827">
+  <meta name="description" content="SB Localy, l'annuaire simple et humain pour trouver les meilleurs commerces et services près de chez vous.">
+  <link rel="canonical" href="https://sblocaly.sbmarketing.fr/">
+  <title>SB Localy — Les bonnes adresses près de chez vous | SB Marketing</title>
+  <link rel="icon" href="https://www.sbmarketing.fr/images/sb-favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://www.sbmarketing.fr/loyalty/assets/dashboard.css?v=3"><link rel="stylesheet" href="styles.css?v=15">
+  <script defer src="data.js?v=15"></script><script defer src="shell.js?v=15"></script><script defer src="app.js?v=15"></script>
+</head>
+<body class="sbx sbl">
+  <a class="sbx-skip" href="#sbx-main">Aller au contenu</a>
+  <header class="sbx-topbar">
+    <div class="sbx-topbar-start">
+      <a class="sbx-logo" href="./" aria-label="SB Localy — Accueil"><img src="https://www.sbmarketing.fr/images/logo-climanova.svg" alt="SB Marketing" width="118" height="24"></a>
+      <span class="sbl-product">Localy</span>
+    </div>
+    <nav class="sbl-topnav" aria-label="Navigation principale"><a href="#categories">Catégories</a><a href="#businesses">Adresses</a><a href="#how">Comment ça marche</a></nav>
+    <div class="sbx-topbar-end">
+      <button class="sbx-top-btn" type="button" data-open-listing><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg><span>Ajouter mon entreprise</span></button>
+    </div>
+  </header>
+
+  <main class="sbx-main" id="sbx-main" tabindex="-1">
+    <div class="sbx-page" id="overview">
+      <section class="sbl-hero">
+        <span class="badge active">Annuaire local · Côte d’Azur</span>
+        <h1>Les bonnes adresses près de chez vous</h1>
+        <p>Restaurants, artisans, boutiques et services sélectionnés sur la Côte d’Azur par SB Marketing.</p>
+        <form class="sbl-search" id="hero-search" role="search">
+          <label class="sbl-search-q"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="sbx-sr">Que recherchez-vous ?</span><input id="search-query" type="search" placeholder="Coiffeur, restaurant, plombier…" autocomplete="off"></label>
+          <label class="sbl-search-city"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span class="sbx-sr">Ville</span><select id="search-city"><option value="">Toutes les villes</option></select></label>
+          <button class="lp-primary" type="submit">Rechercher</button>
+        </form>
+      </section>
+
+      <section class="stats-grid" aria-label="Chiffres clés" id="stats"></section>
+
+      <section class="sbl-section" id="categories">
+        <div class="sbl-section-head"><h2>De quoi avez-vous besoin ?</h2><p>Parcourez les catégories et découvrez les professionnels de votre ville.</p></div>
+        <div class="sbl-cats" id="category-grid"></div>
+      </section>
+
+      <section class="panel" id="businesses">
+        <div class="panel-head">
+          <div><h2 id="listing-title">Toutes les adresses</h2><p id="result-line" aria-live="polite"></p></div>
+          <div class="sbl-filters">
+            <label class="lp-field"><span class="sbx-sr">Secteur</span><select id="sector-filter" aria-label="Secteur"><option value="">Tous les secteurs</option></select></label>
+          </div>
+        </div>
+        <div class="sbl-chips" id="active-filters" hidden></div>
+        <div class="sbl-grid" id="business-grid"></div>
+        <div class="empty-state" id="empty-state" hidden><span class="empty-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><strong>Aucune adresse trouvée</strong><p>Essayez une autre recherche ou affichez toutes les catégories.</p><button class="lp-secondary" type="button" id="clear-filters">Voir toutes les adresses</button></div>
+      </section>
+
+      <div class="overview-lower">
+        <section class="panel" id="how">
+          <div class="panel-head"><div><h2>Comment ça marche</h2><p>La bonne adresse en trois étapes, pour soutenir les entreprises près de chez vous.</p></div></div>
+          <ol class="sbl-steps">
+            <li><i>1</i><div><strong>Recherchez</strong><small>Entrez un métier, un besoin ou choisissez une catégorie.</small></div></li>
+            <li><i>2</i><div><strong>Comparez</strong><small>Services, horaires, notes et informations utiles au même endroit.</small></div></li>
+            <li><i>3</i><div><strong>Contactez</strong><small>Appelez, visitez le site ou rendez-vous chez le professionnel.</small></div></li>
+          </ol>
+        </section>
+        <section class="panel sbl-owner">
+          <span class="badge active">Pour les professionnels</span>
+          <h2>Votre entreprise mérite d’être trouvée.</h2>
+          <p>Créez votre fiche SB Localy, présentez vos services et transformez les recherches locales en nouveaux clients.</p>
+          <button class="lp-primary" type="button" data-open-listing>Référencer mon entreprise</button>
+        </section>
+      </div>
+
+      <footer class="sbl-footer"><span>© 2026 SB Localy · Une initiative <a href="https://www.sbmarketing.fr/">SB Marketing</a>, Nice</span><a href="mailto:contact@sbmarketing.fr">contact@sbmarketing.fr</a></footer>
+    </div>
+  </main>
+
+  <dialog id="listing-dialog" class="sbl-dialog" aria-labelledby="listing-dialog-title">
+    <header><h2 id="listing-dialog-title">Ajouter votre entreprise</h2><button class="sbx-icon-btn dialog-close" type="button" aria-label="Fermer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></header>
+    <form id="listing-form">
+      <p class="sbl-dialog-intro">Présentez-nous votre activité. L’équipe SB Marketing vous recontactera pour préparer votre fiche.</p>
+      <div class="form-grid">
+        <label class="lp-field wide"><span>Nom de l’entreprise</span><input name="business" required placeholder="Ex. Atelier Riviera"></label>
+        <label class="lp-field wide"><span>Secteur</span><select name="sector" required id="listing-sector"><option value="">Choisir un secteur</option></select></label>
+        <label class="lp-field"><span>Ville</span><input name="city" required placeholder="Nice"></label>
+        <label class="lp-field"><span>Téléphone</span><input name="phone" required type="tel" placeholder="06 00 00 00 00"></label>
+        <label class="lp-field wide"><span>E-mail</span><input name="email" required type="email" placeholder="bonjour@entreprise.fr"></label>
+      </div>
+      <div class="form-actions"><button class="lp-secondary dialog-close" type="button">Annuler</button><button class="lp-primary" type="submit">Envoyer ma demande</button></div>
+    </form>
+    <div class="sbl-success" hidden><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><strong>Demande prête</strong><p>Votre messagerie s’ouvre avec la demande pré-remplie. Envoyez-la et nous vous recontactons sous 48 h.</p><button class="lp-secondary dialog-close" type="button">Fermer</button></div>
+  </dialog>
+</body>
+</html>
